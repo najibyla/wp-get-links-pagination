@@ -1,0 +1,48 @@
+{
+  "name": "wp-get-links-pagination",
+  "version": "1.0.0",
+  "description": "Extrait les titres et URLs de tout le contenu d'un site WordPress (API REST, sitemap ou scraping HTML paginé) vers un CSV séparé par des points-virgules.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "wp-get-links": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/parse-local.js",
+    "test:local": "node tests/parse-local.js"
+  },
+  "keywords": [
+    "wordpress",
+    "scraper",
+    "crawler",
+    "sitemap",
+    "wp-json",
+    "rest-api",
+    "csv",
+    "pagination",
+    "cheerio"
+  ],
+  "author": "najibyla",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/najibyla/wp-get-links-pagination.git"
+  },
+  "bugs": {
+    "url": "https://github.com/najibyla/wp-get-links-pagination/issues"
+  },
+  "homepage": "https://github.com/najibyla/wp-get-links-pagination#readme",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "cheerio": "^1.0.0"
+  }
+}

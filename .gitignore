@@ -1,0 +1,9 @@
+node_modules/
+
+# Les exports CSV contiennent le contenu des sites scrapés : on ne les publie pas.
+*.csv
+
+# Divers
+.DS_Store
+*.log
+.env

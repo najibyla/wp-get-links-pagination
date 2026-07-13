@@ -1,0 +1,173 @@
+<!--
+  Fixture de test — page de liste WordPress / Elementor (100 % synthétique).
+
+  Reproduit la structure réelle d'une page de résultats de recherche paginée :
+    - 12 entrées   : <article class="elementor-post"> > h3.elementor-post__title > a
+    - pagination   : a.page-numbers.next  (ici : page 411 -> page 412)
+
+  Aucun contenu tiers : les titres et les URLs sont inventés. Certains titres
+  contiennent volontairement des pièges (entités HTML, point-virgule, esperluette,
+  balise <em>, espaces multiples) pour valider le nettoyage et l'échappement CSV.
+-->
+<html lang="fr">
+<head>
+  <title>Résultats de recherche pour «  » – Page 411 – Monsite</title>
+  <meta property="og:site_name" content="Monsite">
+</head>
+<body class="search paged search-paged-411">
+
+<main>
+  <div class="elementor-posts-container elementor-posts elementor-grid" role="list">
+
+    <article class="elementor-post elementor-grid-item post-2670 page type-page status-publish" role="listitem">
+      <div class="elementor-post__card">
+        <div class="elementor-post__text">
+          <h3 class="elementor-post__title">
+            <a href="https://www.monsite.com/contact/">
+              Contact            </a>
+          </h3>
+        </div>
+      </div>
+    </article>
+
+    <article class="elementor-post elementor-grid-item post-2635 page type-page status-publish" role="listitem">
+      <div class="elementor-post__card">
+        <div class="elementor-post__text">
+          <h3 class="elementor-post__title">
+            <a href="https://www.monsite.com/forum/">
+              Forum communautaire de Monsite            </a>
+          </h3>
+        </div>
+      </div>
+    </article>
+
+    <!-- Entité HTML : l'apostrophe typographique renvoyée par WordPress. -->
+    <article class="elementor-post elementor-grid-item post-2479 page type-page status-publish" role="listitem">
+      <div class="elementor-post__card">
+        <div class="elementor-post__text">
+          <h3 class="elementor-post__title">
+            <a href="https://www.monsite.com/les-bases-du-code/">
+              Les bases d&#8217;un moteur de jeu            </a>
+          </h3>
+        </div>
+      </div>
+    </article>
+
+    <!-- Piège CSV : le titre contient un point-virgule. -->
+    <article class="elementor-post elementor-grid-item post-2474 page type-page status-publish" role="listitem">
+      <div class="elementor-post__card">
+        <div class="elementor-post__text">
+          <h3 class="elementor-post__title">
+            <a href="https://www.monsite.com/atelier-complet/">
+              Atelier complet ; les bases de la programmation            </a>
+          </h3>
+        </div>
+      </div>
+    </article>
+
+    <!-- Esperluette encodée. -->
+    <article class="elementor-post elementor-grid-item post-2401 post type-post status-publish" role="listitem">
+      <div class="elementor-post__card">
+        <div class="elementor-post__text">
+          <h3 class="elementor-post__title">
+            <a href="https://www.monsite.com/pixel-art-et-tilemaps/">
+              Pixel art &amp; tilemaps            </a>
+          </h3>
+        </div>
+      </div>
+    </article>
+
+    <!-- Balise résiduelle dans le titre + espaces multiples. -->
+    <article class="elementor-post elementor-grid-item post-2388 post type-post status-publish" role="listitem">
+      <div class="elementor-post__card">
+        <div class="elementor-post__text">
+          <h3 class="elementor-post__title">
+            <a href="https://www.monsite.com/collisions-2d/">
+              Détection    de <em>collisions</em> en 2D            </a>
+          </h3>
+        </div>
+      </div>
+    </article>
+
+    <article class="elementor-post elementor-grid-item post-2350 post type-post status-publish" role="listitem">
+      <div class="elementor-post__card">
+        <div class="elementor-post__text">
+          <h3 class="elementor-post__title">
+            <a href="https://www.monsite.com/devlogs/78977/">
+              4/5 Ateliers du parcours de bases            </a>
+          </h3>
+        </div>
+      </div>
+    </article>
+
+    <article class="elementor-post elementor-grid-item post-2344 post type-post status-publish" role="listitem">
+      <div class="elementor-post__card">
+        <div class="elementor-post__text">
+          <h3 class="elementor-post__title">
+            <a href="https://www.monsite.com/projets/zombie-infection/">
+              Zombie infection            </a>
+          </h3>
+        </div>
+      </div>
+    </article>
+
+    <!-- Lien relatif : doit être résolu en URL absolue. -->
+    <article class="elementor-post elementor-grid-item post-2301 page type-page status-publish" role="listitem">
+      <div class="elementor-post__card">
+        <div class="elementor-post__text">
+          <h3 class="elementor-post__title">
+            <a href="/cgu/">
+              CGU            </a>
+          </h3>
+        </div>
+      </div>
+    </article>
+
+    <article class="elementor-post elementor-grid-item post-2288 page type-page status-publish" role="listitem">
+      <div class="elementor-post__card">
+        <div class="elementor-post__text">
+          <h3 class="elementor-post__title">
+            <a href="https://www.monsite.com/formations/">
+              La formation Monsite            </a>
+          </h3>
+        </div>
+      </div>
+    </article>
+
+    <article class="elementor-post elementor-grid-item post-2260 post type-post status-publish" role="listitem">
+      <div class="elementor-post__card">
+        <div class="elementor-post__text">
+          <h3 class="elementor-post__title">
+            <a href="https://www.monsite.com/shaders-debutant/">
+              Shaders pour d&eacute;butants            </a>
+          </h3>
+        </div>
+      </div>
+    </article>
+
+    <article class="elementor-post elementor-grid-item post-2199 post type-post status-publish" role="listitem">
+      <div class="elementor-post__card">
+        <div class="elementor-post__text">
+          <h3 class="elementor-post__title">
+            <a href="https://www.monsite.com/lua-love2d/">
+              Débuter avec Lua et LÖVE2D            </a>
+          </h3>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <nav class="elementor-pagination" role="navigation">
+    <a class="page-numbers prev" href="https://www.monsite.com/page/410/?s">« Précédent</a>
+    <a class="page-numbers" href="https://www.monsite.com/?s"><span class="elementor-screen-only">Page</span>1</a>
+    <span class="page-numbers dots">…</span>
+    <a class="page-numbers" href="https://www.monsite.com/page/410/?s"><span class="elementor-screen-only">Page</span>410</a>
+    <span class="page-numbers current"><span class="elementor-screen-only">Page</span>411</span>
+    <a class="page-numbers" href="https://www.monsite.com/page/412/?s"><span class="elementor-screen-only">Page</span>412</a>
+    <a class="page-numbers next" href="https://www.monsite.com/page/412/?s">Suivant »</a>
+  </nav>
+</main>
+
+</body>
+</html>
